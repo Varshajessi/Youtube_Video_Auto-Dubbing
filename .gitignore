@@ -1,0 +1,31 @@
+# Video, audio, and subtitle outputs
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.srt
+*.vtt
+
+# Working folders and cached AI weights
+projects/
+models/
+checkpoints/
+separated/
+.cache/
+huggingface/
+
+# Python and Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
